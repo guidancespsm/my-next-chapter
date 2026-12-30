@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#7057d9">
+<title>MY NEXT CHAPTER — Your Story, Your Possibilities</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Nunito:wght@400;700;800;900&display=swap');
+:root{--ink:#29264b;--muted:#77758f;--purple:#7057d9;--pink:#ff7eaa;--yellow:#ffd66b;--mint:#7bd9bc;--blue:#8bc9ff;--paper:#fffefa;--line:#eeeaf7;--shadow:0 16px 45px #3e2e7815}
+*{box-sizing:border-box}body{margin:0;background:#f5f2ff;color:var(--ink);font-family:Kanit,sans-serif;font-weight:300;background-image:radial-gradient(#d8d0f5 1px,transparent 1px);background-size:22px 22px}
+button,textarea,input{font:inherit}.shell{max-width:1000px;margin:auto;padding:18px 16px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.brand{font:900 17px Nunito,sans-serif;color:var(--purple)}.tag{font-size:12px;background:#fff;padding:7px 12px;border-radius:30px;color:var(--muted);box-shadow:var(--shadow)}
+.progress-wrap{background:#fff;border-radius:30px;height:9px;overflow:hidden;margin:12px 0 22px}.progress{height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--purple));transition:.3s}
+.card{background:var(--paper);border:1px solid #fff;border-radius:27px;padding:clamp(20px,4vw,38px);box-shadow:var(--shadow)}.hidden{display:none!important}
+.hero{text-align:center;padding:42px 22px;position:relative;overflow:hidden}.hero:before,.hero:after{content:'✦';position:absolute;font-size:52px;color:#ffcf5b}.hero:before{left:8%;top:13%}.hero:after{right:8%;bottom:13%;color:#ff8db1}
+.eyebrow{font:900 12px Nunito,sans-serif;letter-spacing:1.8px;color:var(--purple)}h1{font:900 clamp(36px,8vw,64px)/.98 Nunito,sans-serif;margin:14px 0;color:var(--purple)}h1 span{color:var(--pink)}h2{font-size:clamp(22px,4vw,31px);line-height:1.3;margin:8px 0 10px;font-weight:600}h3{font-size:18px;margin:0 0 8px;font-weight:500}
+.lead{color:var(--muted);max-width:700px;margin:12px auto 20px;line-height:1.85}.hint{color:var(--muted);font-size:14px;line-height:1.75}.sticker{display:inline-block;border-radius:14px;padding:8px 13px;font-size:13px;font-weight:500;background:#fff0f5;transform:rotate(-2deg)}
+.btn{border:0;border-radius:15px;padding:12px 19px;font-weight:500;cursor:pointer;transition:.15s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--purple);color:white;box-shadow:0 6px 0 #513aa9}.secondary{background:#f0ecff;color:var(--purple)}.ghost{background:white;border:1px solid var(--line);color:var(--muted)}.btnrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.stephead{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:18px}.stepnum{background:#f0ecff;color:var(--purple);font:900 12px Nunito,sans-serif;padding:8px 12px;border-radius:30px;white-space:nowrap}
+.field{width:100%;border:1.5px solid var(--line);border-radius:16px;padding:14px 15px;background:white;outline:none;line-height:1.75;font-size:16px;resize:vertical}.field:focus{border-color:var(--purple);box-shadow:0 0 0 3px #7357d81a}.story{min-height:210px}.question{margin:20px 0}.qtitle{display:block;font-weight:500;margin-bottom:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1.5px solid var(--line);background:#fff;border-radius:30px;padding:8px 13px;cursor:pointer;font-size:14px}.chip.active{background:#f1edff;border-color:var(--purple);color:var(--purple);font-weight:500}
+.notice{background:#fff8df;border:1px solid #ffe7a2;border-radius:15px;padding:13px 15px;color:#735d27;font-size:13px;line-height:1.7;margin:14px 0}.soft{background:#f3efff;border-radius:18px;padding:16px;margin:12px 0}.resultgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.resultbox{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;min-width:0}.resultbox p,.resultbox li{font-size:14px;line-height:1.75}.resultbox ul{padding-left:19px;margin:8px 0}.full{grid-column:1/-1}.pill{display:inline-block;background:#f0ecff;color:var(--purple);padding:5px 10px;border-radius:20px;font-size:12px;margin:3px}
+.match{border:1.5px solid #e9e3ff;border-radius:17px;padding:14px;margin:10px 0;background:#fff}.matchhead{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.code{background:#f2efff;color:var(--purple);border-radius:8px;padding:3px 7px;font:800 11px Nunito,sans-serif;white-space:nowrap}.fit{font-size:11px;background:#e9f8f1;color:#26785d;border-radius:20px;padding:4px 8px;white-space:nowrap}.muted{color:var(--muted)}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.year{border-radius:18px;padding:14px;background:#f5f0ff}.year:nth-child(2){background:#fff4df}.year:nth-child(3){background:#eaf9f3}.year b{font:900 17px Nunito,sans-serif}.year textarea{margin-top:9px;min-height:110px}
+.loading{display:inline-block;width:16px;height:16px;border:2px solid #ffffff70;border-top-color:white;border-radius:50%;animation:spin .8s linear infinite;vertical-align:middle;margin-right:7px}@keyframes spin{to{transform:rotate(360deg)}}
+.footer{text-align:center;color:#9995ad;font-size:12px;margin:22px 0}.small{font-size:12px;color:var(--muted)}.printonly{display:none}
+@media(max-width:680px){.shell{padding:12px 10px 40px}.card{border-radius:22px;padding:20px 16px}.resultgrid,.timeline{grid-template-columns:1fr}.hero{padding:34px 14px}.hero:before{left:3%;font-size:30px}.hero:after{right:3%;font-size:30px}.tag{font-size:10px}.top{align-items:flex-start}}
+@media print{body{background:white}.shell{max-width:none;padding:0}.top,.progress-wrap,.no-print,.footer{display:none!important}.card{box-shadow:none;border:0;padding:0}.printonly{display:block}.resultbox,.match,.year{break-inside:avoid}}
+</style>
+</head>
+<body><main class="shell">
+<div class="top"><div class="brand">✦ MY NEXT CHAPTER</div><div class="tag">Your story. Your possibilities. 🌈</div></div>
+<div class="progress-wrap"><div class="progress" id="progress"></div></div>
+
+<section class="card hero" id="welcome">
+ <div class="sticker">🌈 YOUR STORY, YOUR WAY</div>
+ <h1>MY NEXT<br><span>CHAPTER</span></h1>
+ <h2>เล่าเรื่องของเรา แล้วมาค้นพบความเป็นไปได้ไปด้วยกัน</h2>
+ <p class="lead">ไม่ต้องทำแบบทดสอบ ไม่ต้องรู้ว่าตัวเองอยากเป็นอะไรตั้งแต่วันนี้ แค่เล่าเรื่องที่เป็นตัวเรา สิ่งที่ชอบ สิ่งที่ทำแล้วมีพลัง หรือเรื่องที่ยังสับสน แล้วให้ AI ช่วยสะท้อนมุมที่เราอาจยังไม่เคยสังเกต 💜</p>
+ <p class="hint">ใช้เวลาประมาณ 8–12 นาที · ไม่มีคำตอบถูกหรือผิด · เขียนสั้นหรือยาวก็ได้</p>
+ <div class="btnrow"><button class="btn primary" onclick="showStep('story')">เริ่มเล่าเรื่องของฉัน 🚀</button></div>
+ <p class="small" style="margin-top:23px">ไม่ต้องใส่ชื่อจริง เลขประจำตัว เบอร์โทรศัพท์ ที่อยู่ หรือข้อมูลส่วนตัวของคนอื่น</p>
+</section>
+
+<section class="card hidden" id="story">
+ <div class="stephead"><div><div class="eyebrow">CHAPTER 01 · YOUR STORY</div><h2>อยากเล่าอะไรเกี่ยวกับตัวเองบ้าง? 🪄</h2><p class="hint">พิมพ์เล่าได้อย่างอิสระ เหมือนกำลังเล่าให้คนที่อยากรู้จักเราได้ฟัง ไม่ต้องเรียงลำดับ ไม่ต้องใช้ภาษาสวยงาม</p></div><span class="stepnum">01 / 03</span></div>
+ <div class="soft"><b>ถ้ายังไม่รู้จะเริ่มตรงไหน ลองนึกถึงเรื่องเหล่านี้ได้</b><p class="hint" style="margin-bottom:0">สิ่งที่ชอบหรือไม่ชอบ · กิจกรรมที่ทำแล้วลืมเวลา · เรื่องที่คนอื่นมักชม · วิชาที่เรียนแล้วรู้สึกสนุก · วิธีที่เราชอบเรียนหรือทำงาน · เรื่องที่กังวล · ความฝันหรือความคาดหวังจากคนรอบตัว · สิ่งที่ยังไม่แน่ใจ</p></div>
+ <label class="qtitle" for="storyText">นี่คือเรื่องราวของฉัน...</label>
+ <textarea id="storyText" class="field story" maxlength="7000" placeholder="สวัสดี เราเป็นคนชอบกินไอติมมากกก ชอบเตะบอลด้วย จริง ๆ ไม่ค่อยอยากคุยกับใครเท่าไหร่ เพราะรู้สึกว่าพูดไม่เก่ง แต่ถ้าให้พิมพ์เราทำได้ดีเลยล่ะ...
+
+เราไม่ค่อยมีความฝันในอนาคต แต่แม่บอกว่าให้เรียนหมอ เลยคิดว่าจะลองดู เราเรียนวิทย์กับเลขได้ แต่ก็ยังไม่แน่ใจว่าตัวเองเก่งอะไร...
+
+เล่าในแบบของเราได้เลย 💬"></textarea>
+ <div class="small" style="text-align:right;margin-top:6px"><span id="count">0</span> / 7,000 ตัวอักษร</div>
+ <div class="question"><label class="qtitle">ถ้าอยากเล่าเพิ่ม ลองเลือกหัวข้อที่ยังไม่ได้พูดถึง (ไม่บังคับ)</label>
+  <div class="chips" id="promptChips">
+   <button class="chip" data-prompt="กิจกรรมอะไรที่ทำแล้วรู้สึกมีพลังหรือมีความสุขมากที่สุด?">⚡ กิจกรรมที่เติมพลัง</button>
+   <button class="chip" data-prompt="เวลาเรียนหรือทำงาน เราชอบวิธีไหน และไม่ชอบอะไร?">🧩 วิธีเรียนรู้</button>
+   <button class="chip" data-prompt="ถ้าไม่มีใครคาดหวังอะไรจากเรา เราอยากลองทำอะไร?">🌱 ความต้องการของเรา</button>
+   <button class="chip" data-prompt="มีเรื่องอะไรที่คนอื่นอาจเข้าใจเราไม่ตรงกับความจริง?">💭 มุมที่คนอื่นอาจไม่เห็น</button>
+   <button class="chip" data-prompt="มีเรื่องไหนที่เรายังสงสัยหรืออยากค้นหาเกี่ยวกับตัวเอง?">🔎 เรื่องที่ยังสงสัย</button>
+  </div>
+ </div>
+ <div class="notice">AI จะช่วยสะท้อนสมมติฐานจากสิ่งที่เราเล่า ไม่ใช่การทดสอบบุคลิกภาพ ความถนัด หรือการวินิจฉัยทางจิตวิทยา และเราไม่จำเป็นต้องเห็นด้วยกับทุกข้อ</div>
+ <div class="btnrow"><button class="btn ghost" onclick="showStep('welcome')">ย้อนกลับ</button><button class="btn primary" id="generateBtn" onclick="generateProfile()">ช่วยสะท้อนเรื่องราวของฉัน ✨</button></div>
+</section>
+
+<section class="card hidden" id="result">
+ <div class="stephead"><div><div class="eyebrow">CHAPTER 02 · REFLECT & EXPLORE</div><h2>นี่คือสิ่งที่เราอาจค้นพบเกี่ยวกับตัวเอง 🌟</h2><p class="hint">อ่านอย่างเปิดใจ แต่เป็นคนเลือกเองว่าอะไรตรงกับเรา</p></div><span class="stepnum">02 / 03</span></div>
+ <div id="aiStatus" class="notice">AI กำลังอ่านเรื่องราวของเรา...</div>
+ <div id="profileContent"></div>
+ <div class="no-print">
+  <div class="soft"><h2>🌈 ยังมีทางเลือกอีกมากมาย</h2><p class="hint">รายการด้านล่างเป็นเส้นทางที่อาจเชื่อมโยงกับสิ่งที่เราเล่า ไม่ใช่คำตอบว่าเราต้องเลือกอะไร ลองเปิดใจดูทั้งทางที่คุ้นเคยและทางที่ไม่เคยนึกถึง</p></div>
+  <div id="majorContent"></div>
+  <div class="btnrow"><button class="btn secondary" onclick="showStep('plan')">ไปวางแผน 3 ปีกันต่อ 🗺️</button><button class="btn ghost" onclick="window.print()">บันทึกผลสะท้อนเป็น PDF</button></div>
+ </div>
+</section>
+
+<section class="card hidden" id="plan">
+ <div class="stephead"><div><div class="eyebrow">CHAPTER 03 · MAKE YOUR NEXT CHAPTER</div><h2>เปลี่ยนความเป็นไปได้ให้เป็นก้าวเล็ก ๆ 🛤️</h2><p class="hint">ไม่จำเป็นต้องตัดสินใจตลอดชีวิต แค่เลือกสิ่งที่อยากลองในช่วง ม.4–ม.6</p></div><span class="stepnum">03 / 03</span></div>
+ <div id="planSuggestions" class="soft"></div>
+ <div class="timeline">
+  <div class="year"><b>ม.4 · EXPLORE</b><p class="small">ลองสำรวจและเริ่มต้น</p><textarea class="field" id="y4" placeholder="เช่น ลองเข้าชมรมฟุตบอล สำรวจคณะที่สนใจ..."></textarea></div>
+  <div class="year"><b>ม.5 · DEVELOP</b><p class="small">ฝึกฝนและพัฒนา</p><textarea class="field" id="y5" placeholder="เช่น ลองทำโครงงาน เข้าร่วมกิจกรรม..."></textarea></div>
+  <div class="year"><b>ม.6 · TAKE ACTION</b><p class="small">เตรียมตัวสู่ก้าวต่อไป</p><textarea class="field" id="y6" placeholder="เช่น ตรวจสอบเกณฑ์สมัคร เตรียมสอบ..."></textarea></div>
+ </div>
+ <div class="question"><label class="qtitle">🎯 MY FIRST STEP — สิ่งเล็ก ๆ ที่จะเริ่มทำภายใน 7 วัน</label><input id="firstStep" class="field" placeholder="เช่น ค้นหาข้อมูลวิชาเอกที่สนใจ 3 วิชา"></div>
+ <div class="question"><label class="qtitle">💌 ข้อความถึงตัวเองในอีก 3 ปี</label><textarea class="field" id="letter" rows="3" placeholder="Dear Future Me,..."></textarea></div>
+ <div class="notice">แผนนี้ปรับเปลี่ยนได้เสมอ เมื่อเราได้ลองทำสิ่งใหม่ ๆ และรู้จักตัวเองมากขึ้น</div>
+ <div class="btnrow no-print"><button class="btn secondary" onclick="window.print()">⬇ ดาวน์โหลด / บันทึก PDF</button><button class="btn ghost" onclick="restart()">เริ่มใหม่</button></div>
+ <p class="small printonly">MY NEXT CHAPTER · Your story. Your possibilities.</p>
+</section>
+
+<div class="footer">Made for curious minds · MY NEXT CHAPTER ✦</div>
+</main>
+<script>
+let currentProfile=null, currentStory='';
+const $=id=>document.getElementById(id);
+function showStep(id){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));$(id).classList.remove('hidden');$('progress').style.width=({welcome:0,story:30,result:70,plan:100}[id]||0)+'%';window.scrollTo({top:0,behavior:'smooth'});}
+$('storyText').addEventListener('input',e=>$('count').textContent=e.target.value.length);
+document.querySelectorAll('[data-prompt]').forEach(b=>b.addEventListener('click',()=>{const t=$('storyText');t.value+=(t.value.trim()?'\n\n':'')+b.dataset.prompt+'\n';t.focus();$('count').textContent=t.value.length;b.classList.toggle('active')}));
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function list(a){return Array.isArray(a)&&a.length?'<ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'<p class="hint">ยังไม่มีข้อมูลเพียงพอ ลองสำรวจเพิ่มเติมได้</p>'}
+function renderProfile(p){
+ const sections=[
+ ['🪞 สิ่งที่เราได้ยินจากเรื่องเล่า','observations'],
+ ['🧠 รูปแบบการคิดที่อาจเห็นได้','thinkingPatterns'],
+ ['💪 จุดแข็งหรือศักยภาพที่น่าลองต่อยอด','strengths'],
+ ['⚡ สิ่งที่ดูเหมือนเติมพลังให้เรา','energySources'],
+ ['🧩 วิธีเรียนรู้และสภาพแวดล้อมที่อาจชอบ','learningPreferences'],
+ ['🌱 เรื่องที่ยังอยากค้นหา','openQuestions']
+ ];
+ let html='<div class="resultbox full" style="background:#f2efff"><span class="pill">A REFLECTION, NOT A LABEL ✨</span><h2 style="color:#7057d9">'+esc(p.title||'หลายความเป็นไปได้ในตัวเรา')+'</h2><p>'+esc(p.overview||'')+'</p></div><div class="resultgrid">';
+ sections.forEach(([title,key])=>html+='<div class="resultbox"><h3>'+title+'</h3>'+list(p[key])+'</div>');
+ html+='<div class="resultbox full"><h3>💬 สิ่งที่อาจเป็นความขัดแย้งหรือโจทย์ที่กำลังเผชิญ</h3>'+list(p.tensions)+'</div>';
+ html+='<div class="resultbox full"><h3>🔭 คำถามชวนคิดต่อ</h3>'+list(p.reflectionQuestions)+'</div>';
+ html+='<div class="resultbox full"><p class="small">'+esc(p.caution||'นี่เป็นเพียงสมมติฐานจากเรื่องเล่า ไม่ใช่ข้อสรุปตายตัว')+'</p></div></div>';
+ return html;
+}
+function renderMajors(p){
+ let html='';
+ const paths=p.pathways||[];
+ paths.forEach((x,i)=>{
+  html+='<div class="match"><div class="matchhead"><h3>'+esc(x.name||'เส้นทางที่น่าลอง')+'</h3><span class="fit">'+esc(x.matchLevel||'น่าลองสำรวจ')+'</span></div><p>'+esc(x.why||'')+'</p><p class="small"><b>สิ่งที่ลองทำได้:</b> '+esc(x.try||'')+'</p><p class="small"><b>คณะ/สาขาที่อาจเกี่ยวข้อง:</b> '+esc((x.universityFields||[]).join(' · '))+'</p><p class="small"><b>กลุ่มอาชีพ:</b> '+esc((x.careerFamilies||[]).join(' · '))+'</p></div>';
+ });
+ html+='<h2 style="margin-top:24px">🏫 วิชาเอกที่อาจอยากรู้จัก</h2><p class="hint">อ้างอิงรายชื่อวิชาเอกในเอกสารโรงเรียนสาธิต มศว ประสานมิตร ปีการศึกษา 2569 แสดงเป็นตัวเลือกให้สำรวจ ไม่ใช่การจัดอันดับความเหมาะสมหรือการรับประกันสิทธิ์เข้าเรียน</p>';
+ (p.schoolMajors||[]).forEach(m=>{
+  html+='<div class="match"><div class="matchhead"><h3>'+esc(m.name)+'</h3><span class="code">'+esc(m.code)+'</span></div><p>'+esc(m.why||'')+'</p><p class="small"><b>สิ่งที่น่าลองก่อนเลือก:</b> '+esc(m.experiment||'')+'</p><p class="small"><b>แนวทางศึกษาต่อ/กลุ่มคณะที่เชื่อมโยง:</b> '+esc((m.relatedFields||[]).join(' · '))+'</p></div>';
+ });
+ html+='<div class="notice">รายชื่อวิชาเอกและแนวทางเชื่อมโยงคณะอ้างอิงเอกสารโรงเรียนปี 2569 โปรดตรวจสอบข้อมูล เกณฑ์การสมัคร และการเปิดรับในปีที่นักเรียนสมัครอีกครั้ง</div>';
+ $('majorContent').innerHTML=html;
+ $('planSuggestions').innerHTML='<h3>🧭 ไอเดียก้าวต่อไปจากเรื่องที่เราเล่า</h3>'+list(p.firstSteps||[]);
+}
+async function generateProfile(){
+ const story=$('storyText').value.trim();
+ if(story.length<35){alert('ลองเล่าเรื่องตัวเองอีกนิดนะ อย่างน้อย 35 ตัวอักษร 😊');return;}
+ currentStory=story;
+ $('generateBtn').disabled=true;$('generateBtn').innerHTML='<span class="loading"></span>กำลังอ่านเรื่องราว...';
+ showStep('result');$('aiStatus').textContent='AI กำลังอ่านเรื่องราวและเชื่อมโยงความเป็นไปได้ให้เรา...';$('profileContent').innerHTML='';$('majorContent').innerHTML='';
+ try{
+  const r=await fetch('/api/reflect',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({story})});
+  const j=await r.json();if(!r.ok)throw new Error(j.error||'เชื่อมต่อ AI ไม่สำเร็จ');
+  currentProfile=j.profile;$('profileContent').innerHTML=renderProfile(j.profile);renderMajors(j.profile);
+  $('aiStatus').textContent='✨ สร้างผลสะท้อนเรียบร้อยแล้ว — ลองอ่านและเลือกเฉพาะสิ่งที่รู้สึกว่าตรงกับเรา';
+ }catch(e){
+  $('aiStatus').textContent='ยังเชื่อมต่อ AI ไม่สำเร็จ กรุณาตรวจสอบการติดตั้ง API และลองอีกครั้ง ('+e.message+')';
+  $('profileContent').innerHTML='<div class="notice">เวอร์ชันนี้ต้องเชื่อมต่อ AI API เพื่อสรุปเรื่องเล่าและจับคู่กับวิชาเอกอย่างมีบริบท กรุณาตรวจสอบ GEMINI_API_KEY และลองใหม่</div>';
+ }
+ $('generateBtn').disabled=false;$('generateBtn').textContent='ช่วยสะท้อนเรื่องราวของฉัน ✨';
+}
+function restart(){if(confirm('เริ่มใหม่และล้างเรื่องราวที่พิมพ์ไว้หรือไม่?')){$('storyText').value='';$('count').textContent='0';['y4','y5','y6','firstStep','letter'].forEach(id=>$(id).value='');currentProfile=null;showStep('welcome');}}
+</script></body></html>
