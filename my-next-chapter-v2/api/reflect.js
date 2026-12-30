@@ -146,16 +146,53 @@ ${story}
    method:"POST",headers:{"Content-Type":"application/json"},
    body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json",temperature:0.55,maxOutputTokens:8000}})
   });
-  if(!api.ok) return res.status(502).json({error:"ผู้ให้บริการ AI ตอบกลับไม่สำเร็จ กรุณาลองใหม่ภายหลัง"});
+    if(!api.ok){
+    const detail=await api.text();
+    console.error("Gemini API HTTP error", JSON.stringify({
+      status:api.status,
+      detail:detail.slice(0,800)
+    }));
+    return res.status(502).json({error:"ผู้ให้บริการ AI ตอบกลับไม่สำเร็จ กรุณาลองใหม่ภายหลัง"});
+  }
+
   const out=await api.json();
-  const raw=out.candidates?.[0]?.content?.parts?.map(p=>p.text||"").join("")||"";
-  const parsed=JSON.parse(raw);
+  const candidate=out.candidates?.[0];
+  const finishReason=candidate?.finishReason||"NO_CANDIDATE";
+  const raw=candidate?.content?.parts?.map(p=>p.text||"").join("")||"";
+
+  console.log("Gemini response metadata", JSON.stringify({
+    finishReason,
+    blockReason:out.promptFeedback?.blockReason||null,
+    candidateCount:out.candidates?.length||0,
+    responseTextLength:raw.length,
+    promptTokenCount:out.usageMetadata?.promptTokenCount||null,
+    outputTokenCount:out.usageMetadata?.candidatesTokenCount||null
+  }));
+
+  if(!raw) throw new Error("Gemini returned no text: "+finishReason);
+
+  let parsed;
+  try{
+    parsed=JSON.parse(raw);
+  }catch(parseError){
+    console.error("Gemini JSON parse error", JSON.stringify({
+      finishReason,
+      responseTextLength:raw.length,
+      parseMessage:parseError.message
+    }));
+    throw new Error("Gemini returned invalid JSON");
+  }
+
   if(!parsed.profile) throw new Error("Missing profile");
   const validCodes=new Set(majors.map(m=>m[0]));
   parsed.profile.schoolMajors=(parsed.profile.schoolMajors||[]).filter(m=>validCodes.has(m.code)).slice(0,7).map(m=>({...m,name:majors.find(x=>x[0]===m.code)?.[1]||m.name}));
   parsed.profile.pathways=(parsed.profile.pathways||[]).slice(0,6);
   return res.status(200).json(parsed);
  }catch(e){
+  console.error("MY_NEXT_CHAPTER reflect error", JSON.stringify({
+    name:e?.name||"Error",
+    message:e?.message||"Unknown error"
+  }));
   return res.status(500).json({error:"สร้างผลสะท้อนไม่สำเร็จ กรุณาลองใหม่"});
  }
 }
