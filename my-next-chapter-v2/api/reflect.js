@@ -71,7 +71,64 @@ const facultyMap = [
 {group:"กีฬา การเคลื่อนไหว และนันทนาการ",codes:["PE","BM","FM","VM","SA","SE","RL"],fields:["วิทยาศาสตร์การกีฬา","พลศึกษา","การจัดการกีฬา","กายภาพบำบัด","นันทนาการ","การจัดการอีเวนต์กีฬา"]},
 {group:"อาหาร การบริการ และการท่องเที่ยว",codes:["FH","FI","RL","GB","BE"],fields:["เทคโนโลยีอาหาร","วิทยาศาสตร์การอาหาร","โภชนาการ","การโรงแรม","การท่องเที่ยว","การจัดการบริการ"]}
 ];
-
+const responseSchema = {
+  type: "OBJECT",
+  properties: {
+    profile: {
+      type: "OBJECT",
+      properties: {
+        title: {type: "STRING"},
+        overview: {type: "STRING"},
+        observations: {type: "ARRAY", items: {type: "STRING"}},
+        thinkingPatterns: {type: "ARRAY", items: {type: "STRING"}},
+        strengths: {type: "ARRAY", items: {type: "STRING"}},
+        energySources: {type: "ARRAY", items: {type: "STRING"}},
+        learningPreferences: {type: "ARRAY", items: {type: "STRING"}},
+        tensions: {type: "ARRAY", items: {type: "STRING"}},
+        openQuestions: {type: "ARRAY", items: {type: "STRING"}},
+        reflectionQuestions: {type: "ARRAY", items: {type: "STRING"}},
+        pathways: {
+          type: "ARRAY",
+          items: {
+            type: "OBJECT",
+            properties: {
+              name: {type: "STRING"},
+              matchLevel: {type: "STRING"},
+              why: {type: "STRING"},
+              universityFields: {type: "ARRAY", items: {type: "STRING"}},
+              careerFamilies: {type: "ARRAY", items: {type: "STRING"}},
+              try: {type: "STRING"}
+            },
+            required: ["name", "matchLevel", "why", "universityFields", "careerFamilies", "try"]
+          }
+        },
+        schoolMajors: {
+          type: "ARRAY",
+          items: {
+            type: "OBJECT",
+            properties: {
+              code: {type: "STRING"},
+              name: {type: "STRING"},
+              why: {type: "STRING"},
+              experiment: {type: "STRING"},
+              relatedFields: {type: "ARRAY", items: {type: "STRING"}}
+            },
+            required: ["code", "name", "why", "experiment", "relatedFields"]
+          }
+        },
+        firstSteps: {type: "ARRAY", items: {type: "STRING"}},
+        caution: {type: "STRING"}
+      },
+      required: [
+        "title", "overview", "observations", "thinkingPatterns",
+        "strengths", "energySources", "learningPreferences",
+        "tensions", "openQuestions", "reflectionQuestions",
+        "pathways", "schoolMajors", "firstSteps", "caution"
+      ]
+    }
+  },
+  required: ["profile"]
+};
 export default async function handler(req,res){
  if(req.method!=="POST") return res.status(405).json({error:"Method not allowed"});
  const key=process.env.GEMINI_API_KEY;
@@ -143,9 +200,19 @@ ${story}
 
 ตอบ JSON เท่านั้น ห้ามใส่ Markdown หรือข้อความนอก JSON`;
   const api=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key="+encodeURIComponent(key),{
-   method:"POST",headers:{"Content-Type":"application/json"},
-   body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json",temperature:0.55,maxOutputTokens:8000}})
-  });
+  method:"POST",
+  headers:{"Content-Type":"application/json"},
+  body:JSON.stringify({
+    contents:[{parts:[{text:prompt}]}],
+    generationConfig:{
+      responseMimeType:"application/json",
+      responseJsonSchema:responseSchema,
+      temperature:0.55,
+      maxOutputTokens:8000
+    }
+  })
+});
+
     if(!api.ok){
     const detail=await api.text();
     console.error("Gemini API HTTP error", JSON.stringify({
