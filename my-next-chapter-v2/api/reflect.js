@@ -144,7 +144,7 @@ ${story}
 ตอบ JSON เท่านั้น ห้ามใส่ Markdown หรือข้อความนอก JSON`;
   const api=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key="+encodeURIComponent(key),{
    method:"POST",headers:{"Content-Type":"application/json"},
-   body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json",temperature:0.55,maxOutputTokens:5000}})
+   body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json",temperature:0.55,maxOutputTokens:8000}})
   });
   if(!api.ok) return res.status(502).json({error:"ผู้ให้บริการ AI ตอบกลับไม่สำเร็จ กรุณาลองใหม่ภายหลัง"});
   const out=await api.json();
