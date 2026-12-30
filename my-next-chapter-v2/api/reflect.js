@@ -125,7 +125,7 @@ ${facultyMap.map(f=>f.group+" [รหัส: "+f.codes.join(", ")+"] ตัว�
 ${story}
 
 ตอบ JSON เท่านั้น ห้ามใส่ Markdown หรือข้อความนอก JSON`;
-  const api=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="+encodeURIComponent(key),{
+  const api=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key="+encodeURIComponent(key),{
    method:"POST",headers:{"Content-Type":"application/json"},
    body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json",temperature:0.55,maxOutputTokens:5000}})
   });
