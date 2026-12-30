@@ -33,8 +33,8 @@ button,textarea,input{font:inherit}.shell{max-width:1000px;margin:auto;padding:1
  <div class="sticker">🌈 YOUR STORY, YOUR WAY</div>
  <h1>MY NEXT<br><span>CHAPTER</span></h1>
  <h2>เล่าเรื่องของเรา แล้วมาค้นพบความเป็นไปได้ไปด้วยกัน</h2>
- <p class="lead">ไม่ต้องทำแบบทดสอบ ไม่ต้องรู้ว่าตัวเองอยากเป็นอะไรตั้งแต่วันนี้ แค่เล่าเรื่องที่เป็นตัวเรา สิ่งที่ชอบ สิ่งที่ทำแล้วมีพลัง หรือเรื่องที่ยังสับสน แล้วให้ AI ช่วยสะท้อนมุมที่เราอาจยังไม่เคยสังเกต 💜</p>
- <p class="hint">ใช้เวลาประมาณ 8–12 นาที · ไม่มีคำตอบถูกหรือผิด · เขียนสั้นหรือยาวก็ได้</p>
+ <p class="lead">ไม่ต้องรีบรู้ว่าตัวเองอยากเป็นอะไร แค่เล่าเรื่องที่เป็นเรา ทั้งสิ่งที่ชอบ สิ่งที่ทำแล้วมีพลัง หรือเรื่องที่ยังสงสัย แล้วมาสำรวจความเป็นไปได้ไปด้วยกัน 💜</p>
+ <p class="hint">ไม่มีคำตอบถูกหรือผิด · เขียนสั้นหรือยาวก็ได้</p>
  <div class="btnrow"><button class="btn primary" onclick="showStep('story')">เริ่มเล่าเรื่องของฉัน 🚀</button></div>
  <p class="small" style="margin-top:23px">ไม่ต้องใส่ชื่อจริง เลขประจำตัว เบอร์โทรศัพท์ ที่อยู่ หรือข้อมูลส่วนตัวของคนอื่น</p>
 </section>
@@ -43,9 +43,9 @@ button,textarea,input{font:inherit}.shell{max-width:1000px;margin:auto;padding:1
  <div class="stephead"><div><div class="eyebrow">CHAPTER 01 · YOUR STORY</div><h2>อยากเล่าอะไรเกี่ยวกับตัวเองบ้าง? 🪄</h2><p class="hint">พิมพ์เล่าได้อย่างอิสระ เหมือนกำลังเล่าให้คนที่อยากรู้จักเราได้ฟัง ไม่ต้องเรียงลำดับ ไม่ต้องใช้ภาษาสวยงาม</p></div><span class="stepnum">01 / 03</span></div>
  <div class="soft"><b>ถ้ายังไม่รู้จะเริ่มตรงไหน ลองนึกถึงเรื่องเหล่านี้ได้</b><p class="hint" style="margin-bottom:0">สิ่งที่ชอบหรือไม่ชอบ · กิจกรรมที่ทำแล้วลืมเวลา · เรื่องที่คนอื่นมักชม · วิชาที่เรียนแล้วรู้สึกสนุก · วิธีที่เราชอบเรียนหรือทำงาน · เรื่องที่กังวล · ความฝันหรือความคาดหวังจากคนรอบตัว · สิ่งที่ยังไม่แน่ใจ</p></div>
  <label class="qtitle" for="storyText">นี่คือเรื่องราวของฉัน...</label>
- <textarea id="storyText" class="field story" maxlength="7000" placeholder="สวัสดี เราเป็นคนชอบกินไอติมมากกก ชอบเตะบอลด้วย จริง ๆ ไม่ค่อยอยากคุยกับใครเท่าไหร่ เพราะรู้สึกว่าพูดไม่เก่ง แต่ถ้าให้พิมพ์เราทำได้ดีเลยล่ะ...
+ <textarea id="storyText" class="field story" maxlength="7000" placeholder="สวัสดี เราชอบวาดภาพ ชอบทำกิจกรรม แม้จะเข้าสังคมไม่เก่งแต่การได้สร้างสรรค์ผลงาน การออกแบบหรือสร้างนวัตกรรมบางอย่างทำให้มีความสุข ท้าทาย รู้สึกภูมิใจ
 
-เราไม่ค่อยมีความฝันในอนาคต แต่แม่บอกว่าให้เรียนหมอ เลยคิดว่าจะลองดู เราเรียนวิทย์กับเลขได้ แต่ก็ยังไม่แน่ใจว่าตัวเองเก่งอะไร...
+เรายังไม่รู้ความฝันของตัวเอง แต่เราเรียนวิทย์กับเลขได้ดี เลยคิดว่าอาชีพหมอก็น่าสนใจ นอกจากนั้นยังมีความชอบและสนใจอื่น ๆ อีก เช่น...
 
 เล่าในแบบของเราได้เลย 💬"></textarea>
  <div class="small" style="text-align:right;margin-top:6px"><span id="count">0</span> / 7,000 ตัวอักษร</div>
@@ -64,7 +64,7 @@ button,textarea,input{font:inherit}.shell{max-width:1000px;margin:auto;padding:1
 
 <section class="card hidden" id="result">
  <div class="stephead"><div><div class="eyebrow">CHAPTER 02 · REFLECT & EXPLORE</div><h2>นี่คือสิ่งที่เราอาจค้นพบเกี่ยวกับตัวเอง 🌟</h2><p class="hint">อ่านอย่างเปิดใจ แต่เป็นคนเลือกเองว่าอะไรตรงกับเรา</p></div><span class="stepnum">02 / 03</span></div>
- <div id="aiStatus" class="notice">AI กำลังอ่านเรื่องราวของเรา...</div>
+ <div id="aiStatus" class="notice">กำลังเรียบเรียงเรื่องราวของเรา...</div>
  <div id="profileContent"></div>
  <div class="no-print">
   <div class="soft"><h2>🌈 ยังมีทางเลือกอีกมากมาย</h2><p class="hint">รายการด้านล่างเป็นเส้นทางที่อาจเชื่อมโยงกับสิ่งที่เราเล่า ไม่ใช่คำตอบว่าเราต้องเลือกอะไร ลองเปิดใจดูทั้งทางที่คุ้นเคยและทางที่ไม่เคยนึกถึง</p></div>
@@ -104,7 +104,7 @@ function renderProfile(p){
  ['🧠 รูปแบบการคิดที่อาจเห็นได้','thinkingPatterns'],
  ['💪 จุดแข็งหรือศักยภาพที่น่าลองต่อยอด','strengths'],
  ['⚡ สิ่งที่ดูเหมือนเติมพลังให้เรา','energySources'],
- ['🧩 วิธีเรียนรู้และสภาพแวดล้อมที่อาจชอบ','learningPreferences'],
+ ['🧩 วิธีเรียนรู้และสภาพแวดล้อมที่ชอบ','learningPreferences'],
  ['🌱 เรื่องที่ยังอยากค้นหา','openQuestions']
  ];
  let html='<div class="resultbox full" style="background:#f2efff"><span class="pill">A REFLECTION, NOT A LABEL ✨</span><h2 style="color:#7057d9">'+esc(p.title||'หลายความเป็นไปได้ในตัวเรา')+'</h2><p>'+esc(p.overview||'')+'</p></div><div class="resultgrid">';
@@ -120,9 +120,9 @@ function renderMajors(p){
  paths.forEach((x,i)=>{
   html+='<div class="match"><div class="matchhead"><h3>'+esc(x.name||'เส้นทางที่น่าลอง')+'</h3><span class="fit">'+esc(x.matchLevel||'น่าลองสำรวจ')+'</span></div><p>'+esc(x.why||'')+'</p><p class="small"><b>สิ่งที่ลองทำได้:</b> '+esc(x.try||'')+'</p><p class="small"><b>คณะ/สาขาที่อาจเกี่ยวข้อง:</b> '+esc((x.universityFields||[]).join(' · '))+'</p><p class="small"><b>กลุ่มอาชีพ:</b> '+esc((x.careerFamilies||[]).join(' · '))+'</p></div>';
  });
- html+='<h2 style="margin-top:24px">🏫 วิชาเอกที่อาจอยากรู้จัก</h2><p class="hint">อ้างอิงรายชื่อวิชาเอกในเอกสารโรงเรียนสาธิต มศว ประสานมิตร ปีการศึกษา 2569 แสดงเป็นตัวเลือกให้สำรวจ ไม่ใช่การจัดอันดับความเหมาะสมหรือการรับประกันสิทธิ์เข้าเรียน</p>';
+ html+='<h2 style="margin-top:24px">🏫 วิชาเอกที่น่าสนใจ</h2><p class="hint">อ้างอิงรายชื่อวิชาเอกในเอกสารโรงเรียนสาธิต มศว ประสานมิตร ปีการศึกษา 2569 แสดงเป็นตัวเลือกให้สำรวจ ไม่ใช่การจัดอันดับความเหมาะสมหรือการรับประกันสิทธิ์เข้าเรียน</p>';
  (p.schoolMajors||[]).forEach(m=>{
-  html+='<div class="match"><div class="matchhead"><h3>'+esc(m.name)+'</h3><span class="code">'+esc(m.code)+'</span></div><p>'+esc(m.why||'')+'</p><p class="small"><b>สิ่งที่น่าลองก่อนเลือก:</b> '+esc(m.experiment||'')+'</p><p class="small"><b>แนวทางศึกษาต่อ/กลุ่มคณะที่เชื่อมโยง:</b> '+esc((m.relatedFields||[]).join(' · '))+'</p></div>';
+  html+='<div class="match"><div class="matchhead"><h3>'+esc(m.name)+'</h3><span class="code">'+esc(m.code)+'</span></div><p>'+esc(m.why||'')+'</p><p class="small"><b>สิ่งที่น่าลองก่อนตัดสินใจ:</b> '+esc(m.experiment||'')+'</p><p class="small"><b>แนวทางศึกษาต่อ/กลุ่มคณะที่เชื่อมโยง:</b> '+esc((m.relatedFields||[]).join(' · '))+'</p></div>';
  });
  html+='<div class="notice">รายชื่อวิชาเอกและแนวทางเชื่อมโยงคณะอ้างอิงเอกสารโรงเรียนปี 2569 โปรดตรวจสอบข้อมูล เกณฑ์การสมัคร และการเปิดรับในปีที่นักเรียนสมัครอีกครั้ง</div>';
  $('majorContent').innerHTML=html;
@@ -133,15 +133,15 @@ async function generateProfile(){
  if(story.length<35){alert('ลองเล่าเรื่องตัวเองอีกนิดนะ อย่างน้อย 35 ตัวอักษร 😊');return;}
  currentStory=story;
  $('generateBtn').disabled=true;$('generateBtn').innerHTML='<span class="loading"></span>กำลังอ่านเรื่องราว...';
- showStep('result');$('aiStatus').textContent='AI กำลังอ่านเรื่องราวและเชื่อมโยงความเป็นไปได้ให้เรา...';$('profileContent').innerHTML='';$('majorContent').innerHTML='';
+ showStep('result');$('aiStatus').textContent='กำลังเรียบเรียงเรื่องราวของเรา...';$('profileContent').innerHTML='';$('majorContent').innerHTML='';
  try{
   const r=await fetch('/api/reflect',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({story})});
-  const j=await r.json();if(!r.ok)throw new Error(j.error||'เชื่อมต่อ AI ไม่สำเร็จ');
+  const j=await r.json();if(!r.ok)throw new Error(j.error||'ยังสร้างผลสะท้อนไม่สำเร็จ');
   currentProfile=j.profile;$('profileContent').innerHTML=renderProfile(j.profile);renderMajors(j.profile);
   $('aiStatus').textContent='✨ สร้างผลสะท้อนเรียบร้อยแล้ว — ลองอ่านและเลือกเฉพาะสิ่งที่รู้สึกว่าตรงกับเรา';
  }catch(e){
-  $('aiStatus').textContent='ยังเชื่อมต่อ AI ไม่สำเร็จ กรุณาตรวจสอบการติดตั้ง API และลองอีกครั้ง ('+e.message+')';
-  $('profileContent').innerHTML='<div class="notice">เวอร์ชันนี้ต้องเชื่อมต่อ AI API เพื่อสรุปเรื่องเล่าและจับคู่กับวิชาเอกอย่างมีบริบท กรุณาตรวจสอบ GEMINI_API_KEY และลองใหม่</div>';
+  $('aiStatus').textContent='ยังสร้างผลสะท้อนไม่สำเร็จ ลองอีกครั้งนะ';
+  $('profileContent').innerHTML='<div class="notice">หากลองอีกครั้งแล้วยังไม่สำเร็จ แจ้งครูแนะแนวให้ช่วยตรวจสอบได้เลย</div>';
  }
  $('generateBtn').disabled=false;$('generateBtn').textContent='ช่วยสะท้อนเรื่องราวของฉัน ✨';
 }
