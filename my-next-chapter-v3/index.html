@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f4ec"><title>MY NEXT CHAPTER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#" id="homeLink"><span class="brand-mark">✳</span> MY NEXT CHAPTER</a><span class="save-state" id="saveState">บันทึกอัตโนมัติ</span></header>
+<main class="shell">
+  <section id="welcome" class="screen active">
+    <div class="hero-card">
+      <div class="eyebrow">A LITTLE SPACE TO DISCOVER YOURSELF</div>
+      <h1>บทต่อไปของเรา<br><em>เริ่มจากการรู้จักตัวเอง</em></h1>
+      <p class="lead">พื้นที่เล็ก ๆ ที่ชวนเราสำรวจสิ่งที่สนใจ มองเห็นสิ่งที่ทำได้ดี และค่อย ๆ คิดถึงก้าวต่อไปของตัวเอง</p>
+      <div class="hero-art" aria-hidden="true"><span>✿</span><span>↗</span><span>✳</span><span>☼</span></div>
+      <button class="primary" id="startBtn">เริ่มสำรวจตัวเอง <span>→</span></button>
+      <p class="micro">ไม่จำเป็นต้องรู้คำตอบทุกอย่างในวันนี้ · ใช้เวลาประมาณ 10–15 นาที</p>
+    </div>
+    <div class="privacy-note">ไม่ต้องกรอกชื่อจริง เลขประจำตัว เบอร์โทรศัพท์ หรือข้อมูลส่วนตัวของใครนะ</div>
+  </section>
+
+  <section id="quiz" class="screen">
+    <div class="step-head"><div class="eyebrow">STEP 01 · DISCOVER</div><h2>ลองสำรวจตัวเองกัน</h2><p>เลือกคำตอบที่ใกล้เคียงกับเรามากที่สุด ไม่มีข้อไหนถูกหรือผิด</p></div>
+    <div class="progress"><span id="progressFill"></span></div><div class="progress-label" id="progressLabel">ข้อ 1 จาก 8</div>
+    <article class="question-card"><div class="q-number" id="qNumber"></div><h3 id="qText"></h3><p class="q-hint" id="qHint"></p><div id="options" class="options"></div></article>
+    <div class="nav-row"><button class="secondary" id="quizBack">ย้อนกลับ</button><button class="primary" id="quizNext">ถัดไป <span>→</span></button></div>
+  </section>
+
+  <section id="personality" class="screen">
+    <div class="step-head"><div class="eyebrow">STEP 02 · PERSONALITY</div><h2>บุคลิกภาพที่เรารู้จัก</h2><p>ถ้าเราเคยรู้จัก MBTI หรือนพลักษณ์ สามารถกรอกไว้เป็นข้อมูลประกอบได้ หรือจะข้ามไปก็ได้เลย</p></div>
+    <div class="form-card">
+      <label for="mbti">MBTI <span>ไม่บังคับ</span></label><select id="mbti"><option value="">ยังไม่ทราบ / ข้ามข้อนี้</option></select>
+      <label for="ennea">นพลักษณ์ (Enneagram) <span>ไม่บังคับ</span></label><select id="ennea"><option value="">ยังไม่ทราบ / ข้ามข้อนี้</option></select>
+      <p class="small-note">ข้อมูลนี้เป็นเพียงมุมมองหนึ่งที่เราเลือกบอก ไม่ใช่คำจำกัดความทั้งหมดของตัวเรา</p>
+    </div>
+    <div class="nav-row"><button class="secondary" id="personBack">ย้อนกลับ</button><button class="primary" id="personNext">ถัดไป <span>→</span></button></div>
+  </section>
+
+  <section id="story" class="screen">
+    <div class="step-head"><div class="eyebrow">STEP 03 · REFLECT</div><h2>เล่าเรื่องของเรา</h2><p>ลองเล่าในแบบที่เป็นตัวเอง ไม่ต้องเขียนให้สวยหรือเป็นทางการก็ได้</p></div>
+    <div class="form-card">
+      <div class="prompt-chips"><span>เราเป็นคนแบบไหน?</span><span>ชอบอะไร?</span><span>ถนัดอะไร?</span><span>อะไรทำให้มีพลัง?</span></div>
+      <label for="storyText">เรื่องราวของเรา</label>
+      <textarea id="storyText" maxlength="8000" rows="12" placeholder="ลองเล่าเรื่องที่เราอยากให้คนอื่นเข้าใจเกี่ยวกับตัวเรา..."></textarea>
+      <div class="counter"><span id="storyHelp">เขียนได้ตามสบาย ไม่จำเป็นต้องตอบทุกคำถาม</span><strong id="charCount">0 / 8,000</strong></div>
+      <div class="privacy-note inline">หลีกเลี่ยงชื่อจริง ข้อมูลติดต่อ และเรื่องส่วนตัวที่ระบุตัวบุคคลได้</div>
+    </div>
+    <div class="nav-row"><button class="secondary" id="storyBack">ย้อนกลับ</button><button class="primary" id="reflectBtn">ดูผลสะท้อนกลับ <span>→</span></button></div>
+    <p id="reflectStatus" class="status" role="status"></p>
+  </section>
+
+  <section id="results" class="screen">
+    <div class="result-actions"><button class="text-button" id="editStory">← กลับไปแก้ไขเรื่องเล่า</button><button class="secondary compact" id="saveImage">บันทึกเป็นรูปภาพ ↓</button></div>
+    <div id="resultCapture" class="result-paper">
+      <div class="eyebrow">YOUR REFLECTION</div><h2>สิ่งที่เราอาจมองเห็น<br><em>เกี่ยวกับตัวเอง</em></h2>
+      <p class="result-intro" id="resultIntro"></p>
+      <div class="result-section"><h3>สิ่งที่น่าสังเกต</h3><div id="observations" class="insight-list"></div></div>
+      <div class="result-section"><h3>จุดแข็งและสิ่งที่เติมพลัง</h3><div id="strengths" class="tag-list"></div></div>
+      <div class="result-section"><h3>แนวทางที่น่าลองสำรวจ</h3><div id="pathways" class="pathway-list"></div></div>
+      <div class="result-section"><h3>วิชาเอกที่อาจน่าสนใจ</h3><div id="majorMatches" class="major-list"></div><p class="micro">รายชื่อวิชาเอกอ้างอิงจากเอกสารปีการศึกษา 2570 รายละเอียดบางวิชายังอยู่ระหว่างรอข้อมูลเพิ่มเติม</p></div>
+      <div class="result-section"><h3>ลองคิดต่ออีกนิด</h3><div id="nextQuestions" class="insight-list"></div></div>
+      <div class="result-foot">นี่เป็นข้อชวนคิดจากข้อมูลที่นักเรียนแบ่งปัน ไม่ใช่คำตัดสินหรือคำทำนาย เลือกเก็บเฉพาะสิ่งที่รู้สึกว่าใช่ได้เลย</div>
+    </div>
+    <div class="nav-row"><button class="secondary" id="resultsBack">ย้อนกลับ</button><button class="primary" id="toPlan">วางแผนบทต่อไป <span>→</span></button></div>
+    <p class="small-note" id="resultMode"></p>
+  </section>
+
+  <section id="plan" class="screen">
+    <div class="step-head"><div class="eyebrow">STEP 04 · MY NEXT STEPS</div><h2>วางแผนบทต่อไปของเรา</h2><p>ลองใช้สิ่งที่ค้นพบจากหน้าก่อนหน้า มาเป็นจุดเริ่มต้นของแผนในแต่ละปี</p></div>
+    <div class="plan-context" id="planContext"></div>
+    <div class="plan-grid">
+      <article class="plan-card"><div class="year">ม.4</div><h3>เริ่มต้น</h3><p>เราอยากลองทำอะไร หรือเริ่มต้นเรียนรู้อะไร?</p><textarea id="plan4" rows="4" maxlength="1500" placeholder="สิ่งที่อยากเริ่ม..."></textarea></article>
+      <article class="plan-card"><div class="year">ม.5</div><h3>ลงมือพัฒนา</h3><p>เราอยากฝึกทักษะหรือเก็บประสบการณ์อะไร?</p><textarea id="plan5" rows="4" maxlength="1500" placeholder="สิ่งที่อยากพัฒนา..."></textarea></article>
+      <article class="plan-card"><div class="year">ม.6</div><h3>เตรียมก้าวต่อไป</h3><p>เราอยากเตรียมตัวหรือเข้าใกล้เป้าหมายอะไร?</p><textarea id="plan6" rows="4" maxlength="1500" placeholder="สิ่งที่อยากเตรียม..."></textarea></article>
+    </div>
+    <div class="nav-row"><button class="secondary" id="planBack">ย้อนกลับ</button><button class="primary" id="savePdf">บันทึกแผนเป็น PDF ↓</button></div>
+    <p class="micro">ข้อมูลจะถูกบันทึกไว้ในอุปกรณ์นี้โดยอัตโนมัติ หากใช้เครื่องสาธารณะ อย่าลืมล้างข้อมูลเมื่อทำเสร็จ</p>
+  </section>
+</main>
+<footer>MY NEXT CHAPTER <span>·</span> ค่อย ๆ รู้จักตัวเอง แล้วค่อย ๆ เขียนบทต่อไป</footer>
+</body></html>

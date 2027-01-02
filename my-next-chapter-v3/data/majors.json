@@ -1,0 +1,446 @@
+[
+  {
+    "code": "IN",
+    "name": "ภาษาอังกฤษเพื่อการสร้างสรรค์นวัตกรรม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "EN",
+    "name": "ภาษาอังกฤษ",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "FR",
+    "name": "ภาษาฝรั่งเศส",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CH",
+    "name": "ภาษาจีน",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "JA",
+    "name": "ภาษาญี่ปุ่น",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "KO",
+    "name": "ภาษาเกาหลี",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "EA",
+    "name": "ภาษาอังกฤษและภาษาอาเซียน",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "VA",
+    "name": "ทัศนศิลป์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "AN",
+    "name": "แอนิเมชัน",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "DM",
+    "name": "ดิจิทัล มีเดีย อาร์ต",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "DF",
+    "name": "ภาพยนตร์ดิจิทัล",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "DS",
+    "name": "ออกแบบ",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "FD",
+    "name": "ออกแบบแฟชั่น",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "JD",
+    "name": "ออกแบบจิวเวลรี่และเครื่องประกอบในงานแฟชั่น",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "AD",
+    "name": "สถาปัตยกรรมและการออกแบบ",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "MA",
+    "name": "คณิตศาสตร์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "MD",
+    "name": "คณิตศาสตร์และการจัดการข้อมูล",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "ME",
+    "name": "คณิตศาสตร์วิศวกรรม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "HT",
+    "name": "วิทยาศาสตร์สุขภาพและเทคโนโลยี",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "SG",
+    "name": "วิทยาศาสตร์และนวัตกรรมสากล",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GH",
+    "name": "วิทยาศาสตร์ทางการแพทย์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GI",
+    "name": "วิทยาศาสตร์นวัตกรรมทางการแพทย์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "HS",
+    "name": "วิทยาศาสตร์สุขภาพและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "SA",
+    "name": "วิทยาศาสตร์สุขภาพเพื่อนักกีฬาและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "HA",
+    "name": "วิทยาศาสตร์สุขภาพและการแพทย์ทางเลือก",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "DA",
+    "name": "ทันตศิลป์วิศวกรรม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "HD",
+    "name": "วิทยาศาสตร์สุขภาพและเวชภัณฑ์เครื่องสำอาง",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "HP",
+    "name": "วิทยาศาสตร์สุขภาพและเภสัชภัณฑ์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CI",
+    "name": "วิทยาศาสตร์เคมีภัณฑ์และนวัตกรรมทางอุตสาหกรรม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "IG",
+    "name": "นวัตกรรมและการออกแบบเกม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "DE",
+    "name": "วิศวกรรมดิจิทัล",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CE",
+    "name": "วิศวกรรมคอมพิวเตอร์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "AI",
+    "name": "วิศวกรรมปัญญาประดิษฐ์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "EE",
+    "name": "วิศวกรรมไฟฟ้าและยานยนต์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CD",
+    "name": "วิศวกรรมคอมพิวเตอร์และเทคโนโลยี",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "FH",
+    "name": "อาหารการโรงแรมและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "MU",
+    "name": "ดุริยางคศิลป์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "AA",
+    "name": "สถาปัตยกรรมอะคูสติก",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "TP",
+    "name": "ดุริยางคศาสตร์ไทยและดนตรีสมัยนิยม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "PA",
+    "name": "ศิลปะการแสดงและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "AK",
+    "name": "สุนทรียภาพและการจัดการศิลปะโขนไทย",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "PM",
+    "name": "การจัดการแสดงและสื่อดิจิทัล",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "KH",
+    "name": "หัวโขนและศิราภรณ์เพื่อการแสดง",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "PE",
+    "name": "พลศึกษาและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "BM",
+    "name": "การจัดการกีฬาบาสเกตบอลและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "FM",
+    "name": "การจัดการกีฬาฟุตบอลและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "VM",
+    "name": "การจัดการกีฬาวอลเลย์บอลและภาษาเพื่อการสื่อสาร",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "RL",
+    "name": "นันทนาการและภาษาเพื่อการท่องเที่ยว",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GM",
+    "name": "การจัดการทั่วไป",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "TL",
+    "name": "ภาษาไทยบูรณาการเพื่ออาชีพ",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GB",
+    "name": "บริหารธุรกิจและการสื่อสารสากล",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "PS",
+    "name": "รัฐศาสตร์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "LA",
+    "name": "นิติศาสตร์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "SO",
+    "name": "สังคมศึกษาเพื่อความเป็นพลโลก",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "TC",
+    "name": "เทคโนโลยีเพื่อการสื่อสารสังคม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "MS",
+    "name": "วิศวกรรมดนตรี",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "SE",
+    "name": "วิศวกรรมการกีฬา",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "EL",
+    "name": "วิศวกรรมและภูมิสถาปัตยกรรม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "AM",
+    "name": "วิศวกรรมเครื่องกลการบินและอวกาศ",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "PD",
+    "name": "วิศวกรรมออกแบบผลิตภัณฑ์",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CF",
+    "name": "วิทยาศาสตร์สิ่งทอเชิงเคมีและการออกแบบแฟชั่น",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "FI",
+    "name": "วิทยาศาสตร์การอาหารและนวัตกรรม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "EM",
+    "name": "วิศวกรรมเครื่องกลและพลังงาน",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CC",
+    "name": "ภาษาไทยเพื่อการสื่อสารเชิงวัฒนธรรม",
+    "group": "main",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "TRI-LS",
+    "name": "รูปแบบการเรียนรู้ไตรภาษา วิชาเอกภาษาศึกษา",
+    "group": "trilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "TRI-SC",
+    "name": "รูปแบบการเรียนรู้ไตรภาษา วิชาเอกวิทยาศาสตร์",
+    "group": "trilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "BEB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกบริหารธุรกิจและการสื่อสารสากล",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "MFB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกคณิตศาสตร์การเงิน",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "MMB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกการบริหารจัดการทางการแพทย์",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "AIB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกปัญญาประดิษฐ์",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "INB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกภาษาอังกฤษเพื่อการสื่อสารและสร้างสรรค์นวัตกรรมเพื่อสังคม",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "ANB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกแอนิเมชันและเกม",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CMB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกดนตรีคลาสสิก",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "SPB",
+    "name": "รูปแบบการเรียนรู้ทวิภาษา-วิชาเอกวิทยาศาสตร์สุขภาพและจิตวิทยา",
+    "group": "bilingual",
+    "descriptionStatus": "pending"
+  }
+]
